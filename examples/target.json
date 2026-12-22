@@ -1,0 +1,67 @@
+{
+  "triggers": [
+    {
+      "title": "Billing",
+      "active": true,
+      "position": 1,
+      "conditions": {
+        "all": [
+          {
+            "field": "status",
+            "operator": "is",
+            "value": "open"
+          }
+        ],
+        "any": []
+      },
+      "actions": [
+        {
+          "field": "group_id",
+          "value": "901"
+        }
+      ]
+    },
+    {
+      "title": "Returns",
+      "active": false,
+      "position": 2,
+      "conditions": {
+        "all": [
+          {
+            "field": "status",
+            "operator": "is",
+            "value": "open"
+          }
+        ],
+        "any": []
+      },
+      "actions": [
+        {
+          "field": "group_id",
+          "value": "902"
+        }
+      ]
+    },
+    {
+      "title": "VIP",
+      "active": true,
+      "position": 3,
+      "conditions": {
+        "all": [
+          {
+            "field": "status",
+            "operator": "is",
+            "value": "open"
+          }
+        ],
+        "any": []
+      },
+      "actions": [
+        {
+          "field": "group_id",
+          "value": "901"
+        }
+      ]
+    }
+  ]
+}
