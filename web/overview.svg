@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 280" font-family="DejaVu Sans, sans-serif">
+ <rect width="940" height="280" rx="22" fill="#103639"/>
+ <g fill="#87edc7" font-size="15" font-weight="bold" letter-spacing="2">
+ <text x="34" y="40">ZENDESK TOOLKIT</text><text x="904" y="40" text-anchor="end">DEMO · SYNTHETIC DATA</text></g>
+ <g fill="#f7fbf9"><rect x="32" y="65" width="280" height="185" rx="14"/><rect x="330" y="65" width="280" height="185" rx="14"/><rect x="628" y="65" width="280" height="185" rx="14"/></g>
+ <g fill="#103639" font-size="20" font-weight="bold"><text x="52" y="103">Inventory</text><text x="350" y="103">Trigger audit</text><text x="648" y="103">Comparison</text></g>
+ <g fill="#076554" font-size="51" font-weight="bold"><text x="52" y="165">20</text><text x="350" y="165">2</text><text x="648" y="165">3</text></g>
+ <g fill="#345859" font-size="16"><text x="52" y="201">5 resource types</text><text x="52" y="226">5 of 6 triggers active</text><text x="350" y="201">1 duplicate set</text><text x="350" y="226">1 potential conflict</text><text x="648" y="201">1 changed · 2 exclusive</text><text x="648" y="226">18 unchanged</text></g>
+</svg>
