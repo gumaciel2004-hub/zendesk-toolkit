@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102e32">
+<title>Zendesk Toolkit · Inventário</title>
+<link rel="stylesheet" href="/style.css">
+<header><div class="wrap line"><strong><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path fill="#84ecc3" d="M2 3h12v12H2zM18 3h12v6H18zM18 13h12v16H18zM2 19h12v10H2z"/></svg>Zendesk Toolkit</strong><button id="open">Conectar</button></div></header>
+<main class="wrap">
+<div class="line"><span class="tag" id="mode"></span><button class="plain" id="manage">Ambientes ⇄</button></div>
+<h1 id="heading">Visão geral</h1>
+<div id="source"></div>
+<p role="status" id="msg"></p>
+<nav><button>Resumo</button><button>Auditoria</button><button>Comparar</button></nav>
+<section id="view"></section>
+<footer>Toolkit independente · v0.3.0 beta · Somente leitura<br>Os dados da análise ficam nesta aba até recarregar.</footer>
+</main>
+<dialog id="modal"><div class="line"><h2 id="title"></h2><button id="close" aria-label="Fechar">×</button></div><section id="body"></section></dialog>
+<script type="module" src="/app.mjs"></script>
+</html>
