@@ -22,7 +22,7 @@ Review Zendesk Support configurations before a migration. Find duplicate trigger
 
 ## Scope and privacy
 
-The web demo and file comparison run in the browser. For live access, a Vercel function exchanges an OAuth code for a read token. The browser uses the token to fetch configuration directly from Zendesk. The read scope can cover more than these five resources. Use an authorized sandbox first. Live OAuth validation is pending.
+The web demo and file comparison run in the browser. For live access, a Vercel function exchanges an OAuth code for a read token. The browser uses the token to fetch configuration directly from Zendesk. The read scope can cover more than these five resources. Use an authorized sandbox first. On 2026-12-22, the web beta completed a live test in one development account. The browser completed OAuth with PKCE, loaded all five resource types and displayed the trigger audit. This test did not cover cross-account migration or the Python CLI.
 
 Only exact condition sets are grouped. Trigger order and ticket changes can affect actual behavior. Review findings manually. Matching across environments uses exact titles or names. Renames and differing internal IDs can produce apparent differences. Keep exports private.
 
