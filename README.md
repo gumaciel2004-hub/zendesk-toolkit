@@ -1,6 +1,8 @@
 # Zendesk Toolkit
 
-TriggerDiff · v0.1.0
+**v0.2.0** · [OAuth setup, five-resource inventory and HTML reports | Guia em português](INVENTORY.md)
+
+## TriggerDiff
 
 Compare two local exports of Zendesk Support ticket triggers before a migration.
 Python 3.10+, standard library only. No network, login or write access.
